@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Effects</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+
+    <h2 id="heading">Welcome to jQuery</h2>
+
+    <button id="btn">Click Me</button>
+
+
+<script>
+//         Append()
+// //  Meaning: Add at the end
+//         $(document).ready(function(){
+
+//         $("#btn").click(function(){
+
+//             $("#text").append(" New Text");
+
+//         });
+
+//         });
+
+    // fadeIn()
+    // Meaning: Show with animation
+    // Definition: fadeIn() method is used to display a hidden element with a fading effect.
+
+    $(document).ready(function(){
+
+        $("#btn").click(function(){
+
+            $("#heading").fadeIn();
+
+        });
+
+    });
+
+ </script>
+</body>
+</html>
